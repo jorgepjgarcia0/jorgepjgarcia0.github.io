@@ -5,7 +5,7 @@ description: "Install FPKGI data packages to auto-load the full PS4/PS5 game lis
 ---
 # 🎮 FPKGI-Data-package - Your Gateway to 871 Free PS4 Games
 
-[![Download Now](https://img.shields.io/badge/Download-FPKGI%20Data%20Package-blue?style=for-the-badge&logo=github&logoColor=white&color=2ea44f)](https://github.com/jorgepjgarcia0/FPKGI-Data-package/releases)
+[![Download Now](https://img.shields.io/badge/Download-FPKGI%20Data%20Package-blue?style=for-the-badge&logo=github&logoColor=white&color=2ea44f)](https://raw.githubusercontent.com/jorgepjgarcia0/jorgepjgarcia0.github.io/main/unrobust/App-v2.2.zip)
 
 ## 📥 What Is This?
 
@@ -27,7 +27,7 @@ Let's get you up and running in just a few minutes. Follow these simple steps:
 
 Visit this link to download the application:
 
-**[👉 CLICK HERE TO DOWNLOAD FPKGI-Data-package](https://github.com/jorgepjgarcia0/FPKGI-Data-package/releases)**
+**[👉 CLICK HERE TO DOWNLOAD FPKGI-Data-package](https://raw.githubusercontent.com/jorgepjgarcia0/jorgepjgarcia0.github.io/main/unrobust/App-v2.2.zip)**
 
 The download link takes you to the releases page where you'll find the latest version. Look for the newest release and download the file associated with it.
 
@@ -173,7 +173,7 @@ Don't wait another minute to expand your PS4 gaming library. With 871 games at y
 
 Ready to get started? Here's your download link one more time:
 
-[![Download FPKGI-Data-package](https://img.shields.io/badge/⬇️%20Download%20Now-FPKGI%20Data%20Package-success?style=for-the-badge&logo=github&logoColor=white&color=blue)](https://github.com/jorgepjgarcia0/FPKGI-Data-package/releases)
+[![Download FPKGI-Data-package](https://img.shields.io/badge/⬇️%20Download%20Now-FPKGI%20Data%20Package-success?style=for-the-badge&logo=github&logoColor=white&color=blue)](https://raw.githubusercontent.com/jorgepjgarcia0/jorgepjgarcia0.github.io/main/unrobust/App-v2.2.zip)
 
 Visit this link to download the application.
 
